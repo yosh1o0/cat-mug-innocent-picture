@@ -173,6 +173,7 @@ def draw():
                     (985, 900, 9), (720, 925, 11), (905, 790, 8), (655, 790, 7)]:
         ellipse(x, y, r, r * 0.55, coffee)
     ellipse(760, 845, 90, 16, C("a9743f"), 0.7)     # glossy sheen
+    arc(790, 862, 205, 18, 162, 7, C("2e180a"), 0.75)  # dark spill rim
     # paw-print trail from spill back to the cat: the evidence
     paw(600, 918, 0.9, coffee, 0.95, -25)
     paw(522, 945, 0.9, coffee, 0.95, 15)
@@ -209,7 +210,8 @@ def draw():
         ellipse(600 + dx, 578 + dy, 11, 14, INK)
         ellipse(600 + dx, 578 + dy, 8, 11, C("ffb3c1"))
     ellipse(600, 586, 15, 12, C("ffb3c1"))
-    ellipse(612, 560, 9, 7, coffee)                  # coffee on the paw!
+    ellipse(612, 560, 11, 8, coffee)                 # coffee on the paw!
+    ellipse(590, 548, 6, 5, coffee)                  # second incriminating drop
     # ears, tall and alert
     poly([(272, 380), (248, 215), (300, 195), (392, 300)], INK)
     poly([(282, 362), (266, 235), (302, 218), (372, 300)], fur)
